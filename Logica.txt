@@ -1,0 +1,9 @@
+
+> Pede a meta anual (km)
+> divide por 12 (meta km/mês)
+
+> Pede sua kilometragem feita
+> imprime distância que falta (meta anual - kilometragem feita) 
+
+
+Km atrasados
